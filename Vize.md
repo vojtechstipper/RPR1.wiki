@@ -1,5 +1,5 @@
 # **Rezervační systém pro bufet OU**
-### ** 1.	Problém**
+### **1.	Problém**
 Univerzitní bufet OU aktuálně neposkytuje webovou aplikaci, která by umožňovala zákazníkům jednoduše objednávat jídlo a zlepšit celkový zážitek z návštěvy bufetu. To znamená, že zákazníci nemají přístup k pohodlnému a modernímu způsobu objednávání jídel online nebo sledování aktuální nabídky předem. Navíc, během pěkného počasí nemohou zákazníci využít možnost objednat si venkovní posezení s dýmkou, protože takové možnosti momentálně neexistují.
 ### **2.	Řešení**
 Webová aplikace, která poskytuje:
