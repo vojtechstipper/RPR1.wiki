@@ -6,7 +6,7 @@ Webová aplikace, která poskytuje:
 * Webová aplikace umožní zákazníkům objednávat jídla předem přes internet.
 * Uživatelé budou moci procházet aktuální nabídku, vybrat si jídla a naplánovat své návštěvy bufetu.
 * Držitelé ISIC budou moci uplatnit slevu po zadání kódu karty ISIC.
-* Objednávky budou možné až po přihlášení uživatelů. aplikace bude důsledně chránit osobní údaje zákazníků. 
+* Objednávky budou možné až po přihlášení uživatelů. aplikace bude důsledně chránit osobní údaje zákazníků (GDPR). 
 * Nepřihlášení uživatelé si mohou zobrazit nabídku jídel. 
 * Personál bude muset potvrzovat přijetí objednávky.
 * Aplikace bude personálu zobrazovat přehled o aktuálních objednávkách a jejich informacích.
