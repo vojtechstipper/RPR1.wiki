@@ -8,7 +8,7 @@ Webová aplikace, která poskytuje:
 * Držitelé ISIC budou moci uplatnit slevu po ukázání karty ISIC.
 * Objednávky budou možné až po přihlášení uživatelů. aplikace bude důsledně chránit osobní údaje zákazníků. 
 * Nepřihlášení uživatelé si mohou zobrazit nabídku jídel. 
-* Minimální stav účtu je 100Kč, které může sloužit jako případná záloha.
+* Minimální stav účtu je 100Kč, které můžou sloužit jako případná záloha.
 * Personál bude muset potvrzovat přijetí objednávky.
 * Aplikace bude personálu zobrazovat přehled o aktuálních objednávkách a jejich informacích.
 * Responzivní webová aplikace.
