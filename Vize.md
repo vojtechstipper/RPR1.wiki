@@ -17,11 +17,3 @@ Webová aplikace, která poskytuje:
 •	Jednotlivý vývojáři
 •	Zákazníci (Koncový uživatelé a administrátor)
 •	Konzultant (Vedoucí předmětu)
-
-### **4.	Use casy**
-•	Objednávání jídla
-•	Prohlížení aktuální nabídky
-•	Platba za objednávku
-•	Správa objednávek
-•	Přihlašování uživatelů
-•	Prohlížení nabídky pro nepřihlášené uživatele
