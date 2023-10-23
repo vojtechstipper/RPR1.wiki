@@ -5,7 +5,7 @@ Univerzitní bufet OU aktuálně neposkytuje webovou aplikaci, která by umožň
 Webová aplikace, která poskytuje:
 * Webová aplikace umožní zákazníkům objednávat jídla předem přes internet.
 * Uživatelé budou moci procházet aktuální nabídku, vybrat si jídla a naplánovat své návštěvy bufetu.
-* Držitelé ISIC budou moci uplatnit slevu po zadání kódu karty ISIC.
+* Držitelé ISIC budou moci uplatnit slevu po předložení karty ISIC.
 * Objednávky budou možné až po přihlášení uživatelů. aplikace bude důsledně chránit osobní údaje zákazníků (GDPR). 
 * Nepřihlášení uživatelé si mohou zobrazit nabídku jídel. 
 * Personál bude muset potvrzovat přijetí objednávky.
@@ -19,4 +19,4 @@ Webová aplikace, která poskytuje:
 * Konzultant (Vedoucí předmětu)
 
 ### **4.	Vize pro zákazníka**
-[Vize pro zákazníka.docx](https://github.com/vojtechstipper/RPR1/files/13068648/Vize.pro.zakaznika.docx)
+[Vize pro zákazníka.docx](https://github.com/vojtechstipper/RPR1/files/13068682/Vize.pro.zakaznika.docx)
