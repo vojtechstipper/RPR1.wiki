@@ -1,4 +1,3 @@
-[architektura.pptx](https://github.com/vojtechstipper/RPR1/files/12926074/architektura.pptx)
+[architektura.pptx](https://github.com/vojtechstipper/RPR1/files/13068915/architektura.pptx)
 
-
-![architektura](https://github.com/vojtechstipper/RPR1/assets/101250861/a192a479-6d89-466c-9312-abf3a85fb686)
+![architektura](https://github.com/vojtechstipper/RPR1/assets/81245409/473d1673-de4c-4e0a-a253-a25c2c781722)
