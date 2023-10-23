@@ -14,5 +14,6 @@ Webová aplikace, která poskytuje:
 
 ### **3.	Stakeholders**
 * Jednotlivý vývojáři
-* Zákazníci (Koncový uživatelé a administrátor)
+* Zákazníci
+* Obsluha bufetu
 * Konzultant (Vedoucí předmětu)
