@@ -10,13 +10,14 @@ Webová aplikace, která poskytuje:
 * Nepřihlášení uživatelé si mohou zobrazit nabídku jídel. 
 * Personál bude muset potvrzovat přijetí objednávky.
 * Aplikace bude personálu zobrazovat přehled o aktuálních objednávkách a jejich informacích.
+* Za příznivého počasí správce může zákazníkům nabídnout možnost rezervace venkovního posezení.
 * Responzivní webová aplikace.
 
 ### **3.	Stakeholders**
 * Jednotlivý vývojáři
 * Zákazníci
-* Administrátoři (obsluha bufetu)
+* Správci, obsluha bufetu
 * Konzultant (Vedoucí předmětu)
 
 ### **4.	Vize pro zákazníka**
-[Vize pro zákazníka.docx](https://github.com/vojtechstipper/RPR1/files/13068682/Vize.pro.zakaznika.docx)
+[Vize pro zákazníka.pdf](https://github.com/vojtechstipper/RPR1/files/13068769/Vize.pro.zakaznika.pdf)
