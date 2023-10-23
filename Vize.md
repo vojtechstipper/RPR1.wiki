@@ -15,5 +15,8 @@ Webová aplikace, která poskytuje:
 ### **3.	Stakeholders**
 * Jednotlivý vývojáři
 * Zákazníci
-* Obsluha bufetu
+* Administrátoři (obsluha bufetu)
 * Konzultant (Vedoucí předmětu)
+
+### **4.	Vize pro zákazníka**
+[Vize pro zákazníka.docx](https://github.com/vojtechstipper/RPR1/files/13068648/Vize.pro.zakaznika.docx)
