@@ -1,12 +1,12 @@
     Přehledná nabídka jídel:
-        Jako uživatel chci mít možnost prohlížet aktuální nabídku jídel, abych mohl plánovat své obědy.
-        Jako uživatel chci mít možnost objednávat svá oblíbená jídla online, abych ušetřil čas při návštěvě bufetu.
+        Jako uživatel chci mít možnost prohlížet aktuální nabídku jídel, abych si mohl dopředu vybírat své obědy.
+        Jako uživatel chci mít možnost objednávat svá jídla online, abych ušetřil čas při návštěvě bufetu.
     Slevy pro studenty:
         Jako student chci mít možnost uplatnit slevy snadno a rychle prostřednictvím své ISIC karty, abych ušetřil peníze.
     Bezpečnost a ochrana dat:
         Jako uživatel chci mít jistotu, že moje osobní údaje jsou v bezpečí a jsou zpracovány v souladu s GDPR, abych neměl obavy o své soukromí.
     Vstřícnost pro všechny:
-        Jako návštěvník chci mít možnost vidět nabídku jídel, aniž bych se musel přihlásit, abych se mohl rozhodnout, zda chci používat aplikaci.
+        Jako návštěvník chci mít možnost vidět nabídku jídel, aniž bych se musel přihlásit.
     Komunikace s personálem:
         Jako uživatel chci dostat potvrzení o přijetí mé objednávky od personálu, abych měl jistotu, že moje objednávka byla zaznamenána.
         Jako člen personálu chci mít přístup k přehledu aktuálních objednávek, abych mohl efektivně spravovat pracovní postupy.
