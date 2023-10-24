@@ -14,3 +14,13 @@
         Jako uživatel chci mít optimální zážitek při používání aplikace na různých zařízeních díky responzivnímu designu, abych mohl využívat aplikaci kdykoli a kdekoli.
     Objednání venkovního posezení:
         Jako správce chci mít možnost nabízet rezervace venkovního posezení prostřednictvím webové aplikace za příznivého počasí, abych mohl maximalizovat využití prostoru bufetu a zvýšit spokojenost zákazníků.
+    Upozornění na alergeny:
+        Jako uživatel chci vidět informace o alergenech u každého jídla, abych se mohl vyvarovat potravinám, které by mi mohly ublížit.
+    Kontakt na personál:
+        Jako uživatel chci mít snadný přístup k kontaktu na personál či vedení bufetu, abych mohl rychle řešit jakékoliv dotazy nebo problémy.
+    Otevírací doba a umístění bufetu:
+        Jako uživatel chci mít možnost zobrazit otevírací dobu a umístění bufetu, abych mohl naplánovat svou návštěvu a snadno jej najít.
+    Správa informací o bufetu:
+        Jako správce bufetu chci mít možnost spravovat informace o bufetu, včetně menu, fotografií a recenzí, abych mohl zajistit aktuální a přesné informace pro návštěvníky.
+    Předobjednání jídel na určitý čas:
+       Jako zákazník chci mít možnost předobjednat si jídlo na konkrétní čas, abych měl jistotu, že moje jídlo bude připraveno přesně, když přijdu.
