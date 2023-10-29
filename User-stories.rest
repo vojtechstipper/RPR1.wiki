@@ -1,15 +1,13 @@
     Přehledná nabídka jídel:
-        Jako uživatel chci mít možnost prohlížet aktuální nabídku jídel, abych si mohl dopředu vybírat své obědy.
+        Jako uživatel chci mít možnost prohlížet nabídku jídel, abych si mohl vybírat své občerstvení.
         Jako uživatel chci mít možnost objednávat svá jídla online, abych ušetřil čas při návštěvě bufetu.
     Slevy pro studenty:
-        Jako student chci mít možnost uplatnit slevy snadno a rychle prostřednictvím své ISIC karty, abych ušetřil peníze.
-    Bezpečnost a ochrana dat:
-        Jako uživatel chci mít jistotu, že moje osobní údaje jsou v bezpečí a jsou zpracovány v souladu s GDPR, abych neměl obavy o své soukromí.
+        Jako student chci mít možnost uplatnit slevy prostřednictvím své ISIC karty, abych ušetřil peníze.
     Vstřícnost pro všechny:
         Jako návštěvník chci mít možnost vidět nabídku jídel, aniž bych se musel přihlásit.
     Komunikace s personálem:
         Jako uživatel chci dostat potvrzení o přijetí mé objednávky od personálu, abych měl jistotu, že moje objednávka byla zaznamenána.
-        Jako člen personálu chci mít přístup k přehledu aktuálních objednávek, abych mohl efektivně spravovat pracovní postupy.
+        Jako člen personálu chci mít přístup k přehledu aktuálních objednávek.
     Přizpůsobení se každému zařízení:
         Jako uživatel chci mít optimální zážitek při používání aplikace na různých zařízeních díky responzivnímu designu, abych mohl využívat aplikaci kdykoli a kdekoli.
     Objednání venkovního posezení:
@@ -17,12 +15,12 @@
     Upozornění na alergeny:
         Jako uživatel chci vidět informace o alergenech u každého jídla, abych se mohl vyvarovat potravinám, které by mi mohly ublížit.
     Kontakt na personál:
-        Jako uživatel chci mít snadný přístup k kontaktu na personál či vedení bufetu, abych mohl rychle řešit jakékoliv dotazy nebo problémy.
+        Jako uživatel chci mít snadný přístup ke kontaktu na personál či vedení bufetu, abych mohl rychle řešit jakékoliv dotazy nebo problémy.
     Otevírací doba a umístění bufetu:
         Jako uživatel chci mít možnost zobrazit otevírací dobu a umístění bufetu, abych mohl naplánovat svou návštěvu a snadno jej najít.
     Správa informací o bufetu:
         Jako správce bufetu chci mít možnost spravovat informace o bufetu, včetně menu, fotografií a recenzí, abych mohl zajistit aktuální a přesné informace pro návštěvníky.
     Předobjednání jídel na určitý čas:
-       Jako zákazník chci mít možnost předobjednat si jídlo na konkrétní čas, abych měl jistotu, že moje jídlo bude připraveno přesně, když přijdu.
+       Jako zákazník chci mít možnost předobjednat si jídlo na konkrétní čas.
     Zobrazení aktuální fronty v bufetu:
        Jako správce chci vidět aktuální frontu objednávek v bufetu, abych mohl rozhodnout, jaké jídlo připravovat nejdříve.
