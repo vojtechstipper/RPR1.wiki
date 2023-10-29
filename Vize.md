@@ -2,22 +2,17 @@
 ### **1.	Problém**
 Univerzitní bufet OU aktuálně neposkytuje webovou aplikaci, která by umožňovala zákazníkům jednoduše objednávat jídlo a zlepšit celkový zážitek z návštěvy bufetu. To znamená, že zákazníci nemají přístup k pohodlnému a modernímu způsobu objednávání jídel online nebo sledování aktuální nabídky předem. Navíc, během pěkného počasí nemohou zákazníci využít možnost objednat si venkovní posezení s dýmkou, protože takové možnosti momentálně neexistují.
 ### **2.	Řešení**
-Webová aplikace, která poskytuje:
-* Webová aplikace umožní zákazníkům objednávat jídla předem přes internet.
-* Uživatelé budou moci procházet aktuální nabídku, vybrat si jídla a naplánovat své návštěvy bufetu.
-* Držitelé ISIC budou moci uplatnit slevu po předložení karty ISIC.
-* Objednávky budou možné až po přihlášení uživatelů. aplikace bude důsledně chránit osobní údaje zákazníků (GDPR). 
-* Nepřihlášení uživatelé si mohou zobrazit nabídku jídel. 
-* Personál bude muset potvrzovat přijetí objednávky.
-* Aplikace bude personálu zobrazovat přehled o aktuálních objednávkách a jejich informacích.
-* Za příznivého počasí správce může zákazníkům nabídnout možnost rezervace venkovního posezení.
-* Responzivní webová aplikace.
+Představujeme webovou aplikaci pro bufet ostravské univerzity, která zákazníkům nabídne:
+* Přehlednou nabídku jídel: Uživatelé budou moci prohlížet aktuální nabídku, plánovat své obědy a objednávat svá oblíbená jídla online.
+* Slevy pro studenty: Po předložení karty ISIC, budou studenti moci uplatnit své slevy snadno a rychle
+* Bezpečnost a ochranu dat: O vaše osobní údaje se nemusíte bát. Naše aplikace je navržena tak, aby důsledně chránila vaše data v souladu s GDPR.
+* Vstřícnost pro všechny: Ačkoli objednávky jsou možné pouze po přihlášení, nabídka bude viditelná všem návštěvníkům. 
+* Komunikace s personálem: Po odeslání objednávky bude personál informován a potvrdí přijetí objednávky. Také bude mít přístup k přehledu o aktuálních objednávkách.
+* Přizpůsobení se každému zařízení: Ať už využíváte mobilní telefon, tablet či počítač, naše aplikace vám poskytne optimální zážitek díky responzivnímu designu.
+* Objednání venkovního posezení: Za příznivého počasí bude správce schopen prostřednictvím webové aplikace nabídnout možnost rezervace venkovního sezení.
 
 ### **3.	Stakeholders**
-* Jednotlivý vývojáři
-* Zákazníci
-* Správci, obsluha bufetu
-* Konzultant (Vedoucí předmětu)
-
-### **4.	Vize pro zákazníka**
-[Vize pro zákazníka.pdf](https://github.com/vojtechstipper/RPR1/files/13068769/Vize.pro.zakaznika.pdf)
+* Jednotlivý vývojáři: Ti, kteří budou aplikaci vyvíjet a zajišťovat její bezproblémový chod.
+* Zákazníci: Koncoví uživatelé, kteří budou aplikaci využívat k objednávání jídel.
+* Správci, obsluha bufetu: lidé, kteří budou spravovat nabídku a sledovat objednávky.
+* Konzultant (Vedoucí předmětu): Odborník na doménovou oblast, který bude radit a směřovat projekt tak, aby co nejlépe vyhovoval potřebám univerzity.
