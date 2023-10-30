@@ -1,14 +1,15 @@
 
 Risky k projektu rezervačního systému bufetu na kampusu OU
+Priorita: A - nejvyšší ... C - nejnižší
 
 | ID | Risk | Řešení | Dopad | Pravděpodobnost | Priorita |
 | 1 | Neznalost technologií všemi členy teamu | Code review a pair programming | Nedodržení termínu, bugy | 100% | A |
-| 2 | Nedostatek zkušeností s rozdělováním úkolů | Pravidelné plánování | Nedodržení termínů | 50% | A |
+| 2 | Nedostatek zkušeností s rozdělováním úkolů | Pravidelné plánování 1x týdně | Nedodržení termínů | 50% | A |
 | 3 | Komunikace mezi lidmi v rámci teamu | Pravidelné plánování a vytvoření kanálu pro komunikaci | Bugy, nepochopení problému a úkolu | 50% | B |
-| 4 | Špatný time management | Vyhrazení časového bloku pro projekt u každého člena | Nedodržení termínu, zpomalení celého projektu | 50% | B |
+| 4 | Špatný time management | Vyhrazení časového bloku pro projekt u každého člena alespoň 2 hodiny týdně | Nedodržení termínu, zpomalení celého projektu | 50% | B |
 | 5 | Forma plateb (platební bránu použít nelze) | Zanalyzovat ostatní možnosti | Nebylo by možno platit předem | 80% | A |
 | 6 | Ověrování slev na isic (zda-li je to vůbec možné) | Zjistit zda je možné se jednoduše napojit na API pro kontrolu | Bylo by potřeba vytvořit jiný systém kontroly nebo funkci zrušit | 80% | A |
 | 7 | Nedostatek kapacit | Plánování s ohledem na kapacity v každém týdnu | Přetahování tasku do dalších sprintů | 100% | B |
-| 8 | Nízká adaptace ze strany zákazníků | Navrhnout aplikaci pro jednoduché použití | Aplikace bude zbytečná a nepoužívaná | 40% | C |
-| 9 | Potvrzování rezervací | Prozkoumat možnosti potvrzování rezervací | Chybějící funkce - zhoršení celkového dojmu z používání | 50% | C |
+| 8 | Nízká adaptace ze strany zákazníků | Pravidelně získávat od testovacíh uživatelů zpětnou vazbu na použitelnost aplikace a její následné úpravy | Aplikace bude zbytečná a nepoužívaná | 40% | C |
+| 9 | Potvrzování rezervací | Prozkoumat možnosti potvrzování rezervací / Vytvořit prototypy různých možnosti a vybrat nejvhodnější | Chybějící funkce - zhoršení celkového dojmu z používání | 50% | C |
 | 10 | Špatná použitelnost - workflow | Vytvořit co nejjednodušší workflow | Špatná použitelnost| 40% | B |
