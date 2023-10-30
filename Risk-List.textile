@@ -12,4 +12,4 @@ Priorita: A - nejvyšší ... C - nejnižší
 | 7 | Nedostatek kapacit | Plánování s ohledem na kapacity v každém týdnu | Přetahování tasku do dalších sprintů | 100% | B |
 | 8 | Nízká adaptace ze strany zákazníků | Pravidelně získávat od testovacíh uživatelů zpětnou vazbu na použitelnost aplikace a její následné úpravy | Aplikace bude zbytečná a nepoužívaná | 40% | C |
 | 9 | Potvrzování rezervací | Prozkoumat možnosti potvrzování rezervací / Vytvořit prototypy různých možnosti a vybrat nejvhodnější | Chybějící funkce - zhoršení celkového dojmu z používání | 50% | C |
-| 10 | Špatná použitelnost - workflow | Vytvořit co nejjednodušší workflow | Špatná použitelnost| 40% | B |
+| 10 | Špatná použitelnost - workflow | Vytvořit co nejjednodušší workflow / objednání do 5 kliků | Špatná použitelnost| 40% | B |
