@@ -5,5 +5,5 @@ Při validační chybě obdržíme po provolání endpointu objekt se zprávou o
 }
 
 Seznam možných chybových kódu a jejich HTTP kodu:
-EntityNotFound - 404
-UnprocessableException - 422
+* EntityNotFound - 404
+* UnprocessableException - 422
