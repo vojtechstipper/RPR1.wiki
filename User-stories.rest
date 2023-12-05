@@ -4,7 +4,7 @@
     Slevy pro studenty:
         Jako student chci mít možnost uplatnit slevy prostřednictvím své ISIC karty, abych ušetřil peníze.
     Vstřícnost pro všechny:
-        Jako návštěvník chci mít možnost vidět nabídku jídel, aniž bych se musel přihlásit.
+        Jako návštěvník chci mít možnost vidět nabídku jídel, aniž bych se musel přihlásit. (Hotovo)
     Komunikace s personálem:
         Jako uživatel chci dostat potvrzení o přijetí mé objednávky od personálu, abych měl jistotu, že moje objednávka byla zaznamenána.
         Jako člen personálu chci mít přístup k přehledu aktuálních objednávek.
