@@ -1,5 +1,5 @@
     Přehledná nabídka jídel:
-        Jako uživatel chci mít možnost prohlížet nabídku jídel, abych si mohl vybírat své občerstvení.
+        Jako uživatel chci mít možnost prohlížet nabídku jídel, abych si mohl vybírat své občerstvení. (Revision)
         Jako uživatel chci mít možnost objednávat svá jídla online, abych ušetřil čas při návštěvě bufetu.
     Slevy pro studenty:
         Jako student chci mít možnost uplatnit slevy prostřednictvím své ISIC karty, abych ušetřil peníze.
@@ -11,7 +11,7 @@
     Přizpůsobení se každému zařízení:
         Jako uživatel chci mít možnost používat aplikaci na různých zařízeních díky responzivnímu designu, abych mohl využívat aplikaci kdykoli a kdekoli.
     Upozornění na alergeny:
-        Jako uživatel chci vidět informace o alergenech u každého jídla, abych se mohl vyvarovat potravinám, které by mi mohly ublížit.
+        Jako uživatel chci vidět informace o alergenech u každého jídla, abych se mohl vyvarovat potravinám, které by mi mohly ublížit. (Revision)
     Kontakt na personál:
         Jako uživatel chci mít snadný přístup ke kontaktu na personál či vedení bufetu, abych mohl rychle řešit jakékoliv dotazy nebo problémy.
     Otevírací doba a umístění bufetu:
