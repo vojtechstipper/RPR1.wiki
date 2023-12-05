@@ -15,7 +15,7 @@
     Kontakt na personál:
         Jako uživatel chci mít snadný přístup ke kontaktu na personál či vedení bufetu, abych mohl rychle řešit jakékoliv dotazy nebo problémy.
     Otevírací doba a umístění bufetu:
-        Jako uživatel chci mít možnost zobrazit otevírací dobu a umístění bufetu, abych mohl naplánovat svou návštěvu a snadno jej najít.
+        Jako uživatel chci mít možnost zobrazit otevírací dobu a umístění bufetu, abych mohl naplánovat svou návštěvu a snadno jej najít. (Hotovo)
     Správa informací o bufetu:
         Jako správce bufetu chci mít možnost spravovat informace o bufetu, včetně menu a fotografií produktu, abych mohl zajistit aktuální a přesné informace pro návštěvníky.
     Předobjednání jídel na určitý čas:
