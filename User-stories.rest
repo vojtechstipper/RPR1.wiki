@@ -13,7 +13,7 @@
     Upozornění na alergeny:
         Jako uživatel chci vidět informace o alergenech u každého jídla, abych se mohl vyvarovat potravinám, které by mi mohly ublížit. (Revision)
     Kontakt na personál:
-        Jako uživatel chci mít snadný přístup ke kontaktu na personál či vedení bufetu, abych mohl rychle řešit jakékoliv dotazy nebo problémy.
+        Jako uživatel chci mít snadný přístup ke kontaktu na personál či vedení bufetu, abych mohl rychle řešit jakékoliv dotazy nebo problémy. (Hotovo)
     Otevírací doba a umístění bufetu:
         Jako uživatel chci mít možnost zobrazit otevírací dobu a umístění bufetu, abych mohl naplánovat svou návštěvu a snadno jej najít. (Hotovo)
     Správa informací o bufetu:
