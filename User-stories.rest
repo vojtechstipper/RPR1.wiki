@@ -11,7 +11,7 @@
     Přizpůsobení se každému zařízení:
         Jako uživatel chci mít možnost používat aplikaci na různých zařízeních díky responzivnímu designu, abych mohl využívat aplikaci kdykoli a kdekoli.
     Upozornění na alergeny:
-        Jako uživatel chci vidět informace o alergenech u každého jídla, abych se mohl vyvarovat potravinám, které by mi mohly ublížit. (Revision)
+        Jako uživatel chci vidět informace o alergenech u každého jídla, abych se mohl vyvarovat potravinám, které by mi mohly ublížit. (Hotovo)
     Kontakt na personál:
         Jako uživatel chci mít snadný přístup ke kontaktu na personál či vedení bufetu, abych mohl rychle řešit jakékoliv dotazy nebo problémy. (Hotovo)
     Otevírací doba a umístění bufetu:
