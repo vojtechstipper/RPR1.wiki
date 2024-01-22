@@ -7,7 +7,7 @@
         Jako návštěvník chci mít možnost vidět nabídku jídel, aniž bych se musel přihlásit. (Hotovo)
     Komunikace s personálem:
         Jako uživatel chci dostat potvrzení o přijetí mé objednávky od personálu, abych měl jistotu, že moje objednávka byla zaznamenána.
-        Jako člen personálu chci mít přístup k přehledu aktuálních objednávek.
+        Jako člen personálu chci mít přístup k přehledu aktuálních objednávek. (Hotovo)
     Přizpůsobení se každému zařízení:
         Jako uživatel chci mít možnost používat aplikaci na různých zařízeních díky responzivnímu designu, abych mohl využívat aplikaci kdykoli a kdekoli.
     Upozornění na alergeny:
