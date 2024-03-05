@@ -1,13 +1,1 @@
-
-Risky k projektu rezervačního systému bufetu na kampusu OU
-Priorita: A - nejvyšší ... C - nejnižší
-
-| ID | Risk | Řešení | Dopad | Pravděpodobnost | Priorita |
-| 1 | Neznalost technologií všemi členy teamu | Code review a pair programming | Nedodržení termínu, bugy | 100% | A |
-| 2 | Nedostatek zkušeností s rozdělováním úkolů | Pravidelné plánování 1x týdně | Nedodržení termínů | 70% | A |
-| 3 | Komunikace mezi lidmi v rámci teamu | Pravidelné plánování a vytvoření kanálu pro komunikaci | Bugy, nepochopení problému a úkolu | 70% | B |
-| 4 | Špatný time management | Vyhrazení časového bloku pro projekt u každého člena alespoň 2 hodiny týdně | Nedodržení termínu, zpomalení celého projektu | 90% | A |
-| 7 | Nedostatek kapacit | Plánování s ohledem na kapacity v každém týdnu | Přetahování tasku do dalších sprintů | 100% | B |
-| 8 | Nízká adaptace ze strany zákazníků | Pravidelně získávat od testovacíh uživatelů zpětnou vazbu na použitelnost aplikace a její následné úpravy | Aplikace bude zbytečná a nepoužívaná | 40% | C |
-| 9 | Potvrzování rezervací | Prozkoumat možnosti potvrzování rezervací / Vytvořit prototypy různých možnosti a vybrat nejvhodnější | Chybějící funkce - zhoršení celkového dojmu z používání | 50% | C |
-| 10 | Špatná použitelnost - workflow | Vytvořit co nejjednodušší workflow / objednání do 5 kliků | Špatná použitelnost| 40% | B |
+[risklist.docx](https://github.com/vojtechstipper/RPR1/files/14499809/risklist.docx)
