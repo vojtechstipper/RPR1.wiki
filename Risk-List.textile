@@ -4,6 +4,6 @@
 | 3  | Komunikace mezi lidmi v rámci teamu | Pravidelné plánování a vytvoření kanálů pro komunikaci | Bugy, nepochopení problému a úkolu | 70% -> 40% | B |
 | 4  | Špatný time management | Vyhrazení časového bloku pro projekt u každého člena alespoň 2 hodiny týdně | Nedodržení termínu, zpomalení celého projektu | 90% -> 70% -> 50% | A -> B |
 | 8  | Nízká adaptace ze strany zákazníků | Pravidelně získávat od testovacích uživatelů zpětnou vazbu na použitelnost aplikace a její následné úpravy | Aplikace bude zbytečná a nepoužívaná | 40% | C |
-| 9  | Potvrzování rezervací | Prozkoumat možnosti potvrzování rezervací / Vytvořit prototypy různých možností a vybrat nejvhodnější | Chybějící funkce – zhoršení celkového dojmu z používání | 50% -> 80% | C -> ???? |
+| 9  | Potvrzování rezervací | Prozkoumat možnosti potvrzování rezervací / Vytvořit prototypy různých možností a vybrat nejvhodnější | Chybějící funkce – zhoršení celkového dojmu z používání | 50% -> 80% -> 50% | C -> A -> B |
 | 11 | Ztráta člena týmu | Dobrý popis tasků | Přebrání tasků, nedodržení termínu | 80% | B |
 | 12 | Ztráta zákazníka | Použít pro jiného zákazníka s malými změnami | Projekt bez využití | 40% | C |
