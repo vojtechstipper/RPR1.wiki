@@ -19,6 +19,6 @@
     Správa informací o bufetu:
         Jako správce bufetu chci mít možnost spravovat informace o bufetu, včetně menu a fotografií produktu, abych mohl zajistit aktuální a přesné informace pro návštěvníky. (Hotovo)
     Předobjednání jídel na určitý čas:
-       Jako zákazník chci mít možnost předobjednat si jídlo na konkrétní čas.
+       Jako zákazník chci mít možnost předobjednat si jídlo na konkrétní čas. (Hotovo)
     Zobrazení aktuální fronty v bufetu:
        Jako správce chci vidět aktuální frontu objednávek v bufetu, abych mohl rozhodnout, jaké jídlo připravovat nejdříve. (Hotovo)
