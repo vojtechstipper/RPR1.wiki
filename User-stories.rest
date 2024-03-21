@@ -9,7 +9,7 @@
         Jako uživatel chci dostat potvrzení o přijetí mé objednávky od personálu, abych měl jistotu, že moje objednávka byla zaznamenána.
         Jako člen personálu chci mít přístup k přehledu aktuálních objednávek. (Hotovo)
     Přizpůsobení se každému zařízení:
-        Jako uživatel chci mít možnost používat aplikaci na různých zařízeních díky responzivnímu designu, abych mohl využívat aplikaci kdykoli a kdekoli.
+        Jako uživatel chci mít možnost používat aplikaci na různých zařízeních díky responzivnímu designu, abych mohl využívat aplikaci kdykoli a kdekoli. (Hotovo)
     Upozornění na alergeny:
         Jako uživatel chci vidět informace o alergenech u každého jídla, abych se mohl vyvarovat potravinám, které by mi mohly ublížit. (Hotovo)
     Kontakt na personál:
