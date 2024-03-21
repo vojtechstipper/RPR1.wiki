@@ -1,7 +1,6 @@
     Přehledná nabídka jídel:
-        Jako uživatel chci mít možnost prohlížet nabídku jídel, abych si mohl vybírat své občerstvení, včetně obrázků a popisů, abych si mohl lépe vybrat své občerstvení. (Hotovo)
-        
-Jako uživatel chci mít možnost objednávat svá jídla online, abych ušetřil čas při návštěvě bufetu.
+        Jako uživatel chci mít možnost prohlížet nabídku jídel, abych si mohl vybírat své občerstvení, včetně obrázků a popisů, abych si mohl lépe vybrat své občerstvení.(Hotovo)
+        Jako uživatel chci mít možnost objednávat svá jídla online, abych ušetřil čas při návštěvě bufetu.
     Slevy pro studenty:
         Jako student chci mít možnost uplatnit slevy prostřednictvím své ISIC karty, abych ušetřil peníze.
     Vstřícnost pro všechny:
