@@ -2,7 +2,7 @@
 | 1  | Neznalost technologií všemi členy teamu | Code review a pair programming | Nedodržení termínu, bugy | 100% -> 20% | A -> C |
 | 2  | Nedostatek zkušeností s rozdělováním úkolů | Pravidelné plánování 1x týdně | Nedodržení termínu | 70% -> 20% -> 15% | A -> B |
 | 3  | Komunikace mezi lidmi v rámci teamu | Pravidelné plánování a vytvoření kanálů pro komunikaci | Bugy, nepochopení problému a úkolu | 70% -> 40% | B |
-| 4  | Špatný time management | Vyhrazení časového bloku pro projekt u každého člena alespoň 2 hodiny týdně | Nedodržení termínu, zpomalení celého projektu | 90% -> 70% -> 50% | A -> B |
+| 4  | Špatný time management | Vyhrazení časového bloku pro projekt u každého člena alespoň 2 hodiny týdně | Nedodržení termínu, zpomalení celého projektu | 90% -> 70% -> 50% -> 30% | A -> B -> C |
 | 8  | Nízká adaptace ze strany zákazníků | Pravidelně získávat od testovacích uživatelů zpětnou vazbu na použitelnost aplikace a její následné úpravy | Aplikace bude zbytečná a nepoužívaná | 40% | C |
 | 9  | Potvrzování rezervací | Prozkoumat možnosti potvrzování rezervací / Vytvořit prototypy různých možností a vybrat nejvhodnější | Chybějící funkce – zhoršení celkového dojmu z používání | 50% -> 80% -> 50% | C -> A -> B |
 | 12 | Ztráta zákazníka | Použít pro jiného zákazníka s malými změnami | Projekt bez využití | 40% | C |
